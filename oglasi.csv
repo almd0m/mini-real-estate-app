@@ -1,0 +1,11 @@
+id,tip_oglasa,tip_nekretnine,grad,kvadratura,cijena,kontakt_vlasnika
+1,Prodaja,Stan,Podgorica,45,78000,069123456
+2,Izdavanje,Stan,Podgorica,38,350,067234567
+3,Prodaja,Kuća,Nikšić,62,92000,068345678
+4,Izdavanje,Stan,Bar,55,420,069456789
+5,Prodaja,Stan,Budva,70,145000,067567890
+6,Izdavanje,Stan,Herceg Novi,48,500,068678901
+7,Prodaja,Kuća,Cetinje,58,67000,069789012
+8,Izdavanje,Stan,Tivat,40,450,067890123
+9,Prodaja,Kuća,Podgorica,85,165000,068901234
+10,Izdavanje,Stan,Nikšić,50,300,069012345
